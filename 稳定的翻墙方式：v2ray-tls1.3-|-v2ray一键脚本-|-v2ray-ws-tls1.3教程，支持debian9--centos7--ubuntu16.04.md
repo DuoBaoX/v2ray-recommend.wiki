@@ -22,7 +22,7 @@ v2ray从4.18开始支持tls1.3了，本文介绍v2ray使用websocket+tls1.3最�
 
 1、使用SSH工具连接VPS，执行下列命令，选择安装v2ray+ws+tls
 
-curl -O https://raw.githubusercontent.com/atrandys/v2ray-ws-tls/master/v2ray_ws_tls1.3.sh && chmod +x v2ray_ws_tls1.3.sh && ./v2ray_ws_tls1.3.sh
+curl -O https://raw.githubusercontent.com/DuoBaoX/v2ray-ws-tls/master/v2ray_ws_tls1.3.sh && chmod +x v2ray_ws_tls1.3.sh && ./v2ray_ws_tls1.3.sh
 
 2、等待脚本执行，过程中会提示需要输入域名，输入解析到本VPS的域名，然后回车
 
@@ -30,7 +30,7 @@ curl -O https://raw.githubusercontent.com/atrandys/v2ray-ws-tls/master/v2ray_ws_
 
 4、安装BBR加速，指向下面命令
 
-cd /usr/src && wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh 
+cd /usr/src && wget -N --no-check-certificate "https://raw.githubusercontent.com/DuoBaoX/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh 
 
 5、注意在弹出的安装界面首先选择1，安装BBR内核,安装过程可能时间较长,耐心等待。
 
