@@ -19,3 +19,5 @@ vless + tcp + tls一键脚本，搭建也简单，已配置好fallbacks
 未知问题请反馈https://t.me/atrandys
 bash <(curl -L -s https://raw.githubusercontent.com/DuoBaoX/v2ray-ws-tls/master/vless_tcp_tls.sh)
 vless+ws+tls配置文件
+
+本文章转载：作者：atrandys，如若转载，请注明出处：https://www.atrandys.com/2020/77.html
